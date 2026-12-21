@@ -31,7 +31,7 @@ a{color:var(--accent)}
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 21V12a8 8 0 0 1 8-8h6v6a8 8 0 0 1-8 8H7"/><path d="M9 15l6-6"/></svg>
     <h1>Hafif – Gizlilik Politikası</h1>
   </header>
-  <p class="muted">Son güncelleme: 16 Aralık 2026</p>
+  <p class="muted">Son güncelleme: 21 Aralık 2026</p>
 
   <div class="card">
     <strong>Kısaca:</strong> Girdiğin sağlık verileri (kilo, doz, ilaç, yan etkiler, ölçüler, beslenme, fotoğraflar, notlar) yalnızca kendi telefonunda saklanır; hiçbir sunucuya gönderilmez ve kimseyle paylaşılmaz. Hesap yok. Uygulamanın nasıl kullanıldığını anlamak için <a href="#istatistik">kullanım istatistiği</a> toplarız: hangi ekranların açıldığı ve hangi düğmelere basıldığı gibi; bunda sağlık verin, adın ya da e-postan yoktur. Bu istatistikler analiz hizmeti PostHog'un Avrupa Birliği'ndeki sunucularında tutulur. Barkod okuttuğunda yalnızca barkod numarası ürün bilgisi için <a href="#barkod">Open Food Facts</a>'e gider.
@@ -80,7 +80,7 @@ a{color:var(--accent)}
   <p>Widget eklersen Hafif, gösterilecek bilgileri (ör. kilo, sıradaki iğne, su ve protein) telefonundaki uygulama klasöründe küçük bir dosyaya yazar ve widget'ı telefonda çizer. Bu bilgiler hiçbir yere gönderilmez; ancak ana ekranında göründükleri için telefonunu görenler de görebilir. Widget'ı istediğin zaman ana ekrandan kaldırabilirsin.</p>
 
   <h2>Hafif Plus aboneliği</h2>
-  <p>Hafif Plus'ı satın alırsan ödeme tamamen mağaza üzerinden yapılır: Android'de Google Play, iPhone'da App Store. Kart ve ödeme bilgilerini yalnızca Google ya da Apple görür. Hafif, aboneliğinin etkin olup olmadığını telefonundaki mağazadan öğrenir ve bu bilgiyi yalnızca cihazında saklar. Satın alma bilgilerin bizim bir sunucumuza gönderilmez.</p>
+  <p>Hafif Plus'ı satın alırsan ödeme tamamen mağaza üzerinden yapılır: Android'de Google Play, iPhone'da App Store. Kart ve ödeme bilgilerini yalnızca Google ya da Apple görür. Hafif, aboneliğinin etkin olup olmadığını telefonundaki mağazadan öğrenir. Abonelikleri (deneme, yenileme, iptal) takip edebilmek için mağazanın satın alma makbuzu; cihaza özel rastgele bir kimlik (kullanım istatistiklerindeki kimliğin aynısı), uygulama sürümü ve diliyle birlikte abonelik yönetim hizmeti <b>RevenueCat</b>'e (RevenueCat, Inc., ABD) gönderilir. Makbuzda ürün, fiyat, para birimi, ülke ve satın alma tarihleri bulunur; adın, e-postan, kart bilgilerin ve sağlık verilerin gönderilmez. RevenueCat bu bilgileri yalnızca bizim adımıza, aboneliği doğrulamak ve raporlamak için işler.</p>
   <p>Aboneliğini istediğin zaman iptal edebilirsin: Android'de Google Play → Abonelikler, iPhone'da Ayarlar → [adın] → Abonelikler. iPhone'da abonelik, iptal edilmedikçe dönem sonundan en az 24 saat önce otomatik yenilenir ve ücret Apple hesabından alınır.</p>
 
   <h2 id="barkod">Barkod tarama (Hafif Plus)</h2>
@@ -108,6 +108,7 @@ a{color:var(--accent)}
     <li><b>PostHog (analiz):</b> yukarıdaki "Kullanım istatistikleri" bölümünde anlatılan kullanım bilgileri, AB'deki sunucularda.</li>
     <li><b>Cloudflare:</b> günlük toplam sayıların tutulduğu kendi sunucumuzun altyapısı.</li>
     <li><b>Open Food Facts ve Google ML Kit:</b> yalnızca sen barkod okuttuğunda (yukarıdaki "Barkod tarama" bölümü).</li>
+    <li><b>RevenueCat (abonelik yönetimi):</b> yalnızca Plus satın aldıysan, yukarıdaki "Hafif Plus" bölümünde anlatılan satın alma makbuzu.</li>
     <li><b>Google Play ve App Store:</b> abonelik ödemeleri ve değerlendirme penceresi.</li>
   </ul>
   <p>Uygulama zaman zaman mağazanın kendi değerlendirme penceresini (Google Play ya da App Store) gösterebilir. Bu pencere mağaza tarafından sunulur; Hafif'in verilerin bu pencereyle paylaşılmaz.</p>
